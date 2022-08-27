@@ -9,14 +9,14 @@
 * CITResewn
 * collective
 * colormatic
-* compacthelpcommand_
+* compacthelpcommand
 * continuity
 * CullLessLeaves
 * Debugify
 * dynamicfps
 * enhancedblockentities
 * entityculling
-* entity_texture_features__x
+* entity texture features
 * api
 * languagekotlinkotlin
 * fabrishot
@@ -46,7 +46,7 @@
 * nofade
 * optigui
 * puzzle
-* reeses_sodium_options
+* reeses sodium options
 * replaymod
 * shulkerboxtooltip
 * smoothboot
