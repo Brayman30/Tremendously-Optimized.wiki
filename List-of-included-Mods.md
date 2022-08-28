@@ -7,9 +7,7 @@
 * Capes
 * cem
 * CITResewn
-* collective
 * colormatic
-* compacthelpcommand
 * continuity
 * CullLessLeaves
 * Debugify
